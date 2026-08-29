@@ -1,4 +1,4 @@
-package oops.pillars.Polymorphism.Overriding;
+package oops.Pillars.Polymorphism.Overriding;
 
 public class Animal {
     void Kill(){

@@ -1,4 +1,4 @@
-package oops.pillars.Abstraction.partial;
+package oops.Pillars.Abstraction.partial;
 
 abstract class Car {
     abstract void Sports();

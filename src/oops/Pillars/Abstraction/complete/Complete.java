@@ -1,14 +1,16 @@
-package oops.pillars.Abstraction.complete;
+package oops.Pillars.Abstraction.complete;
 
 public interface Complete {
-    void Sound();
-    void car();
+    void Sound();// method
+    void car(); // method
 }
 class Hybrid implements Complete{
-    public void Sound(){
+    public void Sound(){ // method
+
         System.out.println("no Sound");
     }
-    public void car(){
+    public void car(){ //method
+
         System.out.println("BMW");
     }
 
@@ -17,6 +19,4 @@ class Hybrid implements Complete{
         H1.Sound();
         H1.car();
     }
-
-
 }

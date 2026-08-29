@@ -1,4 +1,4 @@
-package oops.pillars.Encapsulation;
+package oops.Pillars.Encapsulation;
 
 public class Encapsulation {
     private String Name;
@@ -61,11 +61,12 @@ public class Encapsulation {
 
 }
 //can't mpdify from the diferent class without the get and set keysssss
-//class Test {
-//    public static void main(String[] args) {
-//
-//        Encapsulation E1 = new Encapsulation();
-//
-//        E1.Name = "h";
-//    }
-//}
+class Test {
+    public static void main(String[] args) {
+
+        Encapsulation E1 = new Encapsulation();
+        System.out.println(E1.getName());
+    }
+}
+// to access and MOdifiy the data out side the class in the Encapsulation we should use get and set keyword without this it will
+// throw the error
